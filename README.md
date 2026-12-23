@@ -112,5 +112,5 @@ RAG_project/
 ## ✨ 👨‍💻 Author
 **Chandan Kumar**
 
-**GitHub:** @ChandanGhub
+**[GitHub](https://github.com/ChandanGhub)**
 
