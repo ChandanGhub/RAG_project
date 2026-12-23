@@ -107,9 +107,10 @@ RAG_project/
 └── streamlit_rag_chatbot.py   # Streamlit UI & streaming chat handler
 
 ```
+---
 
-##👨‍💻 Author
-Chandan Kumar
+## ✨ 👨‍💻 Author
+**Chandan Kumar**
 
-GitHub: @ChandanGhub
+**GitHub:** @ChandanGhub
 
