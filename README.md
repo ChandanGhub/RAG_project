@@ -110,7 +110,9 @@ RAG_project/
 ---
 
 ## ✨ 👨‍💻 Author
+<p align="center">
 **Chandan Kumar**
+</p>
 
 <p align="center">
 
