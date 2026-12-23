@@ -112,5 +112,18 @@ RAG_project/
 ## ✨ 👨‍💻 Author
 **Chandan Kumar**
 
-**[GitHub](https://github.com/ChandanGhub)**
+<p align="center">
+
+<a href="https://github.com/ChandanGhub">
+  <img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://linkedin.com/in/chandan1500">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+
+</p>
+
+---
 
