@@ -106,5 +106,10 @@ RAG_project/
 ├── requirements.txt           # Python dependencies
 └── streamlit_rag_chatbot.py   # Streamlit UI & streaming chat handler
 
+```
 
+##👨‍💻 Author
+Chandan Kumar
+
+GitHub: @ChandanGhub
 
